@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "94337383849",
+    "project_id": "wasla-96981",
+    "storage_bucket": "wasla-96981.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94337383849:android:921352fc5ebdc136a518b8",
+        "android_client_info": {
+          "package_name": "com.example.waslaa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIIvYX_JHt8prXmeiS_o2f7xDCkNeUx0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
